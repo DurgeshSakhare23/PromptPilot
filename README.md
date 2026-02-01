@@ -84,5 +84,6 @@ If you have a suggestion that would make this better, please fork the repo and c
 
 ## 🙌 Acknowledgments
 
-  * Developed with 💖 by **Tanmay Jadhav**
+  * Developed with 💖 by **Durgesh Sakhare**
   * Powered by the incredible APIs from **Google AI** and **Hugging Face**
+
